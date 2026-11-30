@@ -87,6 +87,9 @@ class Options:
     zero123plus_v: str = 'v11'
     scale: float = 1.0
     export_texmap: bool = False
+    # torch.compile the VAE decoder and the reconstruction model (encoder, triplane transformer). The first calls compile, so this
+    # pays off when several objects are generated in one process (demo, batch runs), not for a single image.
+    compile: bool = False
     save_video: bool = False
     distance: float = 4.5
     use_cond: bool = False
