@@ -35,7 +35,7 @@ scipy
 tqdm
 transformers
 trimesh
-kiui >= 0.2.3
+kiui >= 0.2.3, != 0.3.5  # the 0.3.5 wheel ships an empty kiui/typing.py, so kiui.utils fails to import
 xatlas
 roma
 plyfile
